@@ -1,0 +1,305 @@
+{
+    "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+    "bomFormat": "CycloneDX",
+    "specVersion": "1.6",
+    "serialNumber": "urn:uuid:d5b789a1-8a62-4c1e-9fd9-2e23dfd5bb22",
+    "version": 1,
+    "metadata": {
+        "timestamp": "2026-12-02T17:58:39Z",
+        "lifecycles": [
+            {
+                "phase": "post-build"
+            }
+        ],
+        "tools": {
+            "components": [
+                {
+                    "type": "application",
+                    "name": "CRA Kit",
+                    "version": "1.0.0",
+                    "externalReferences": [
+                        {
+                            "type": "website",
+                            "url": "https://github.com/fernandotellado/cra-kit"
+                        }
+                    ]
+                }
+            ]
+        },
+        "component": {
+            "type": "application",
+            "bom-ref": "product",
+            "name": "Demo Shop Tools",
+            "version": "1.2.0",
+            "description": "Demo plugin used to test CRA Kit. It does nothing.",
+            "supplier": {
+                "name": "Example Studio",
+                "url": [
+                    "https://example.com/"
+                ]
+            },
+            "licenses": [
+                {
+                    "expression": "GPL-2.0-or-later"
+                }
+            ],
+            "properties": [
+                {
+                    "name": "wordpress:type",
+                    "value": "plugin"
+                },
+                {
+                    "name": "wordpress:requires_at_least",
+                    "value": "6.6"
+                },
+                {
+                    "name": "wordpress:requires_php",
+                    "value": "7.4"
+                },
+                {
+                    "name": "wordpress:requires_plugins",
+                    "value": "woocommerce"
+                },
+                {
+                    "name": "wordpress:text_domain",
+                    "value": "demo-shop-tools"
+                }
+            ]
+        }
+    },
+    "components": [
+        {
+            "type": "library",
+            "bom-ref": "pkg:composer/guzzlehttp/guzzle@7.4.0",
+            "name": "guzzle",
+            "group": "guzzlehttp",
+            "version": "7.4.0",
+            "description": "Guzzle is a PHP HTTP client library",
+            "licenses": [
+                {
+                    "expression": "MIT"
+                }
+            ],
+            "purl": "pkg:composer/guzzlehttp/guzzle@7.4.0",
+            "externalReferences": [
+                {
+                    "type": "vcs",
+                    "url": "https://github.com/guzzle/guzzle.git"
+                },
+                {
+                    "type": "website",
+                    "url": "http://guzzlephp.org/"
+                }
+            ],
+            "evidence": {
+                "occurrences": [
+                    {
+                        "location": "vendor/guzzlehttp/guzzle"
+                    }
+                ]
+            },
+            "properties": [
+                {
+                    "name": "cra-kit:detected_by",
+                    "value": "composer"
+                },
+                {
+                    "name": "cra-kit:source",
+                    "value": "vendor/composer/installed.json"
+                },
+                {
+                    "name": "cra-kit:confidence",
+                    "value": "high"
+                }
+            ]
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:composer/guzzlehttp/psr7@2.1.0",
+            "name": "psr7",
+            "group": "guzzlehttp",
+            "version": "2.1.0",
+            "description": "PSR-7 message implementation that also provides common utility methods",
+            "licenses": [
+                {
+                    "expression": "MIT"
+                }
+            ],
+            "purl": "pkg:composer/guzzlehttp/psr7@2.1.0",
+            "externalReferences": [
+                {
+                    "type": "vcs",
+                    "url": "https://github.com/guzzle/psr7.git"
+                }
+            ],
+            "evidence": {
+                "occurrences": [
+                    {
+                        "location": "vendor/guzzlehttp/psr7"
+                    }
+                ]
+            },
+            "properties": [
+                {
+                    "name": "cra-kit:detected_by",
+                    "value": "composer"
+                },
+                {
+                    "name": "cra-kit:source",
+                    "value": "vendor/composer/installed.json"
+                },
+                {
+                    "name": "cra-kit:confidence",
+                    "value": "high"
+                }
+            ]
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:composer/psr/http-message@1.0.1",
+            "name": "http-message",
+            "group": "psr",
+            "version": "1.0.1",
+            "description": "Common interface for HTTP messages",
+            "licenses": [
+                {
+                    "expression": "MIT"
+                }
+            ],
+            "purl": "pkg:composer/psr/http-message@1.0.1",
+            "externalReferences": [
+                {
+                    "type": "vcs",
+                    "url": "https://github.com/php-fig/http-message.git"
+                }
+            ],
+            "evidence": {
+                "occurrences": [
+                    {
+                        "location": "vendor/psr/http-message"
+                    }
+                ]
+            },
+            "properties": [
+                {
+                    "name": "cra-kit:detected_by",
+                    "value": "composer"
+                },
+                {
+                    "name": "cra-kit:source",
+                    "value": "vendor/composer/installed.json"
+                },
+                {
+                    "name": "cra-kit:confidence",
+                    "value": "high"
+                }
+            ]
+        },
+        {
+            "type": "library",
+            "bom-ref": "pkg:composer/phpunit/phpunit@9.5.10",
+            "name": "phpunit",
+            "group": "phpunit",
+            "version": "9.5.10",
+            "description": "The PHP Unit Testing framework.",
+            "licenses": [
+                {
+                    "expression": "BSD-3-Clause"
+                }
+            ],
+            "purl": "pkg:composer/phpunit/phpunit@9.5.10",
+            "externalReferences": [
+                {
+                    "type": "vcs",
+                    "url": "https://github.com/sebastianbergmann/phpunit.git"
+                }
+            ],
+            "evidence": {
+                "occurrences": [
+                    {
+                        "location": "vendor/phpunit/phpunit"
+                    }
+                ]
+            },
+            "properties": [
+                {
+                    "name": "cra-kit:detected_by",
+                    "value": "composer"
+                },
+                {
+                    "name": "cra-kit:source",
+                    "value": "vendor/composer/installed.json"
+                },
+                {
+                    "name": "cra-kit:confidence",
+                    "value": "high"
+                },
+                {
+                    "name": "cra-kit:dev_dependency",
+                    "value": "true"
+                }
+            ]
+        },
+        {
+            "type": "library",
+            "bom-ref": "banner:select2@4.0.3",
+            "name": "Select2",
+            "version": "4.0.3",
+            "evidence": {
+                "occurrences": [
+                    {
+                        "location": "assets/js/select2/select2.min.js"
+                    }
+                ]
+            },
+            "properties": [
+                {
+                    "name": "cra-kit:detected_by",
+                    "value": "banner"
+                },
+                {
+                    "name": "cra-kit:source",
+                    "value": "banner"
+                },
+                {
+                    "name": "cra-kit:confidence",
+                    "value": "medium"
+                }
+            ]
+        }
+    ],
+    "dependencies": [
+        {
+            "ref": "product",
+            "dependsOn": [
+                "pkg:composer/guzzlehttp/guzzle@7.4.0",
+                "banner:select2@4.0.3"
+            ]
+        },
+        {
+            "ref": "pkg:composer/guzzlehttp/guzzle@7.4.0",
+            "dependsOn": [
+                "pkg:composer/guzzlehttp/psr7@2.1.0",
+                "pkg:composer/psr/http-message@1.0.1"
+            ]
+        },
+        {
+            "ref": "pkg:composer/guzzlehttp/psr7@2.1.0",
+            "dependsOn": [
+                "pkg:composer/psr/http-message@1.0.1"
+            ]
+        },
+        {
+            "ref": "pkg:composer/psr/http-message@1.0.1",
+            "dependsOn": []
+        },
+        {
+            "ref": "pkg:composer/phpunit/phpunit@9.5.10",
+            "dependsOn": []
+        },
+        {
+            "ref": "banner:select2@4.0.3",
+            "dependsOn": []
+        }
+    ]
+}

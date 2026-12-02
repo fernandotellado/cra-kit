@@ -1,0 +1,186 @@
+{
+  "document": {
+    "category": "csaf_security_advisory",
+    "csaf_version": "2.0",
+    "distribution": {
+      "text": "Public advisory. It may be redistributed without restrictions.",
+      "tlp": {
+        "label": "WHITE"
+      }
+    },
+    "lang": "en",
+    "notes": [
+      {
+        "category": "summary",
+        "text": "Example Forms 2.0.0 to 2.4.0 lets a contributor-level user store JavaScript in a form field label. The code runs when an administrator opens the form in the builder. We have evidence that the flaw is being exploited. Version 2.4.1 fixes it.",
+        "title": "Summary"
+      },
+      {
+        "category": "general",
+        "text": "Update to 2.4.1. If you cannot update right away, deactivate the plugin or remove the contributor role from accounts you do not trust until you can. After updating, check Users for administrator accounts you did not create and review the forms changed since 28 November 2026.",
+        "title": "What to do"
+      },
+      {
+        "category": "legal_disclaimer",
+        "text": "This advisory describes the situation known on its publication date and may be updated.",
+        "title": "Terms of use"
+      }
+    ],
+    "publisher": {
+      "category": "vendor",
+      "contact_details": "security@example.com",
+      "name": "Example Studio",
+      "namespace": "https://example.com"
+    },
+    "references": [
+      {
+        "category": "self",
+        "summary": "This advisory in CSAF format",
+        "url": "https://example.com/security/csaf/2026/exa-2026-001.json"
+      },
+      {
+        "category": "external",
+        "summary": "Advisory page for users",
+        "url": "https://example.com/security/exa-2026-001/"
+      }
+    ],
+    "title": "Example Forms: actively exploited stored XSS in the form builder",
+    "tracking": {
+      "current_release_date": "2026-12-06T10:00:00.000Z",
+      "generator": {
+        "date": "2026-12-06T10:00:00.000Z",
+        "engine": {
+          "name": "CRA Kit template",
+          "version": "1.0.0"
+        }
+      },
+      "id": "EXA-2026-001",
+      "initial_release_date": "2026-12-05T16:00:00.000Z",
+      "revision_history": [
+        {
+          "date": "2026-12-05T16:00:00.000Z",
+          "number": "1",
+          "summary": "First release: exploitation confirmed, mitigation available, no fix yet."
+        },
+        {
+          "date": "2026-12-06T10:00:00.000Z",
+          "number": "2",
+          "summary": "Version 2.4.1 with the fix released."
+        }
+      ],
+      "status": "final",
+      "version": "2"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "vers:generic/>=2.0.0|<2.4.1",
+                "product": {
+                  "name": "Example Forms 2.0.0 to 2.4.0",
+                  "product_id": "CSAFPID-0001",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:a:example:example_forms:*:*:*:*:*:wordpress:*:*"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "2.4.1",
+                "product": {
+                  "name": "Example Forms 2.4.1",
+                  "product_id": "CSAFPID-0002",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:a:example:example_forms:2.4.1:*:*:*:*:wordpress:*:*"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "Example Forms"
+          }
+        ],
+        "category": "vendor",
+        "name": "Example Studio"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cwe": {
+        "id": "CWE-79",
+        "name": "Improper Neutralization of Input During Web Page Generation"
+      },
+      "discovery_date": "2026-12-04T09:15:00.000Z",
+      "ids": [
+        {
+          "system_name": "Example Studio advisories",
+          "text": "EXA-2026-001"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "The form builder saves field labels without sanitising them and prints them in the editor without escaping. Any user who can edit forms, contributors included, can store JavaScript that runs in the browser of the administrator who opens that form.",
+          "title": "Description"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "CSAFPID-0002"
+        ],
+        "known_affected": [
+          "CSAFPID-0001"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "date": "2026-12-06T10:00:00.000Z",
+          "details": "Update to Example Forms 2.4.1 from the Plugins screen or download it from the product page.",
+          "product_ids": [
+            "CSAFPID-0001"
+          ],
+          "url": "https://example.com/plugins/example-forms/"
+        },
+        {
+          "category": "workaround",
+          "details": "Until you can update, deactivate the plugin or remove the contributor role from accounts you do not trust.",
+          "product_ids": [
+            "CSAFPID-0001"
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 5.4,
+            "baseSeverity": "MEDIUM",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+            "version": "3.1"
+          },
+          "products": [
+            "CSAFPID-0001"
+          ]
+        }
+      ],
+      "threats": [
+        {
+          "category": "exploit_status",
+          "date": "2026-12-04T09:15:00.000Z",
+          "details": "Actively exploited. We received logs from two customers showing the payload creating new administrator accounts."
+        },
+        {
+          "category": "impact",
+          "details": "An attacker with a contributor account can take over the site when an administrator opens the affected form."
+        }
+      ],
+      "title": "Stored cross-site scripting in form field labels"
+    }
+  ]
+}

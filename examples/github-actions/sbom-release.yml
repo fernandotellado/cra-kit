@@ -1,0 +1,53 @@
+# Copy this file to .github/workflows/sbom-release.yml in your plugin or theme
+# repository. On every published release it builds the SBOM and the due
+# diligence report and attaches them to the release. It uses the CRA Kit
+# plugin from the command line, without WordPress.
+#
+# Adjust the "Build the release folder" step to however you build the package
+# you distribute. Scan what your users install, not the development checkout.
+
+name: SBOM for releases
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sbom:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+
+      - name: Build the release folder
+        run: |
+          # If your plugin uses Composer, install production dependencies here:
+          # composer install --no-dev --prefer-dist --no-progress
+          mkdir -p "build/${{ github.event.repository.name }}"
+          rsync -a --exclude=.git --exclude=.github --exclude=node_modules --exclude=tests --exclude=build ./ "build/${{ github.event.repository.name }}/"
+
+      - name: Get CRA Kit
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/cra-kit.zip" https://github.com/fernandotellado/cra-kit/releases/download/1.0.0/cra-kit.zip
+          unzip -q "$RUNNER_TEMP/cra-kit.zip" -d "$RUNNER_TEMP"
+
+      - name: Build SBOM and report
+        run: php "$RUNNER_TEMP/cra-kit/cra-kit.php" sbom "build/${{ github.event.repository.name }}" --out=sbom --format=cyclonedx,spdx,md --online
+
+      - name: Attach to the release
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "${{ github.event.release.tag_name }}" sbom/* --clobber
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sbom
+          path: sbom/

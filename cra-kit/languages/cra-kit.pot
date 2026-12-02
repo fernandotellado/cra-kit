@@ -1,0 +1,328 @@
+# Copyright (C) 2026 Fernando Tellado
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-02T17:54:54+00:00\n"
+"Project-Id-Version: CRA Kit 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/fernandotellado/cra-kit/issues\n"
+"X-Domain: cra-kit\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: cra-kit.php:3
+#: includes/class-ayudawp-crakit-admin.php:73
+#: includes/class-ayudawp-crakit-admin.php:74
+msgid "CRA Kit"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: cra-kit.php:4
+msgid "https://github.com/fernandotellado/cra-kit"
+msgstr ""
+
+#. Description of the plugin
+#: cra-kit.php:5
+msgid "Component list (SBOM), due diligence report and Cyber Resilience Act deadlines for the plugins and themes you sell."
+msgstr ""
+
+#. Author of the plugin
+#: cra-kit.php:9
+msgid "Fernando Tellado"
+msgstr ""
+
+#. Author URI of the plugin
+#: cra-kit.php:10
+msgid "https://ayudawp.com"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:103
+msgid "Open"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:137
+msgid "Choose a plugin or a theme, or upload a zip file."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:138
+msgid "That plugin or theme is not installed on this site."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:139
+msgid "Choose at least one output."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:140
+msgid "The zip file could not be uploaded."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:141
+msgid "The uploaded file is not a zip file."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:142
+msgid "This server cannot open zip files (the PHP zip extension is missing). Pick an installed plugin or theme instead."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:143
+msgid "The zip file could not be opened."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:144
+msgid "The zip file contains paths outside its own folder and was not extracted."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:145
+msgid "The zip file is too big once extracted."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:146
+msgid "The zip file could not be extracted to the temporary folder."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:147
+msgid "The plugin file could not be copied to the temporary folder."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:148
+msgid "That result is no longer available. Generate it again."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:203
+#: includes/class-ayudawp-crakit-admin.php:375
+#: includes/class-ayudawp-crakit-admin.php:405
+#: includes/class-ayudawp-crakit-admin.php:418
+msgid "You do not have permission to use this tool."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:432
+msgid "Builds the component list (SBOM) of a plugin or theme you distribute, with a due diligence report, and works out the reporting deadlines of the EU Cyber Resilience Act. Use it on your development site: it reads the files of the plugin or theme you pick, it does not audit the site."
+msgstr ""
+
+#. translators: %s: link to the templates on GitHub
+#: includes/class-ayudawp-crakit-admin.php:438
+#, php-format
+msgid "Templates for user notices, the disclosure policy and the ENISA reporting form: %s. Not legal advice."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:439
+msgid "CRA Kit on GitHub"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:466
+msgid "Download CycloneDX"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:467
+msgid "Download SPDX"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:468
+msgid "Download report"
+msgstr ""
+
+#. translators: 1: plugin or theme name, 2: version
+#: includes/class-ayudawp-crakit-admin.php:476
+#, php-format
+msgid "Result for %1$s %2$s"
+msgstr ""
+
+#. translators: 1: number of components, 2: high findings, 3: medium findings, 4: informative findings
+#: includes/class-ayudawp-crakit-admin.php:486
+#, php-format
+msgid "%1$d components identified. Findings: %2$d high, %3$d medium, %4$d informative."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:493
+msgid "The result is kept for one hour."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:519
+msgid "Discard result"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:541
+msgid "Component list (SBOM)"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:547
+msgid "What to analyse"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:553
+msgid "An installed plugin or theme"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:557
+msgid "Plugin or theme"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:559
+msgid "Choose one"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:560
+msgid "Plugins"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:565
+msgid "Themes"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:576
+msgid "The zip file you distribute"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:580
+msgid "Zip file"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:585
+msgid "Analyse what your customers install. If your build leaves out development files, upload the release zip instead of picking the copy installed here."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:591
+msgid "Outputs"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:596
+msgid "Due diligence report (Markdown)"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:601
+msgid "Report language"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:610
+msgid "Online check"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:614
+msgid "Look up known vulnerabilities, latest versions and abandoned packages"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:617
+msgid "Sends only package names and versions to OSV.dev, Packagist and the npm registry. Nothing about this site is sent."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:622
+msgid "Folders to skip"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:625
+msgid "Relative to the plugin or theme folder, separated by commas."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:629
+msgid "Generate"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:664
+msgid "Reporting deadlines"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:665
+msgid "Article 14 deadlines from the moment you became aware of an actively exploited vulnerability or a severe incident. The ENISA platform asks for dates in UTC."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:681
+msgid "Type"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:684
+msgid "Actively exploited vulnerability"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:685
+msgid "Severe incident"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:690
+msgid "When you became aware"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:694
+msgid "Fix or mitigation available"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:697
+msgid "Vulnerabilities only. Optional."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:701
+msgid "72 h notification sent"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:704
+msgid "Severe incidents only. Optional."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:708
+msgid "Time zone of these dates"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:718
+msgid "Work out deadlines"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:747
+#: includes/class-ayudawp-crakit-admin.php:752
+msgid "Unknown time zone."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:763
+msgid "One of the dates is not valid."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:768
+msgid "Enter when you became aware."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:784
+msgid "Awareness"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:785
+msgid "Early warning (24 h)"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:786
+msgid "Notification (72 h)"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:787
+msgid "Final report (14 days after the fix)"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:788
+msgid "Final report (one month after the 72 h notification)"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:791
+msgid "Add when the fix or mitigation became available to work out the final report."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:792
+msgid "The final report is worked out as if the notification went out when the 72 hours ran out. Add the real date for the exact figure."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:801
+msgid "Milestone"
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:820
+msgid "Deadlines run from when you became aware, not from when it happened."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:821
+msgid "Also inform affected users (Article 14(8)) without waiting for the final report."
+msgstr ""
+
+#: includes/class-ayudawp-crakit-admin.php:822
+msgid "Micro and small enterprises cannot be fined for missing the 24 h deadline (Article 64(10)), but they can for the rest."
+msgstr ""

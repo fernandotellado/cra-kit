@@ -1,0 +1,60 @@
+/* CRA Kit admin screen. */
+.ayudawp-crakit-intro {
+	max-width: 60em;
+}
+
+.ayudawp-crakit-box {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+	margin: 20px 0;
+	max-width: 1200px;
+	padding: 4px 20px 16px;
+}
+
+.ayudawp-crakit-actions .button {
+	margin: 0 6px 6px 0;
+}
+
+.ayudawp-crakit-report {
+	border-top: 1px solid #dcdcde;
+	margin-top: 16px;
+	overflow-x: auto;
+}
+
+.ayudawp-crakit-report h2 {
+	font-size: 1.2em;
+	margin-top: 1.6em;
+}
+
+.ayudawp-crakit-report table.widefat {
+	margin: 8px 0 16px;
+	width: auto;
+	min-width: 50%;
+}
+
+.ayudawp-crakit-report td,
+.ayudawp-crakit-report th {
+	vertical-align: top;
+}
+
+.ayudawp-crakit-report code {
+	font-size: 12px;
+	word-break: break-all;
+}
+
+.ayudawp-crakit-report blockquote {
+	border-left: 4px solid #dba617;
+	margin: 1em 0;
+	padding-left: 12px;
+}
+
+.ayudawp-crakit-deadlines {
+	margin: 12px 0;
+	max-width: 900px;
+}
+
+.ayudawp-crakit-notes {
+	list-style: disc;
+	margin-left: 2em;
+}

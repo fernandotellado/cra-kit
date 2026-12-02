@@ -1,0 +1,37 @@
+# Copy this file to .github/workflows/sbom-check.yml to check the components
+# of your plugin or theme on every pull request and every Monday. The job fails
+# when a shipped component has known vulnerabilities (HIGH findings).
+
+name: Component check
+
+on:
+  pull_request:
+  schedule:
+    - cron: '17 6 * * 1'
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+
+      # If your plugin uses Composer, install production dependencies here:
+      # - run: composer install --no-dev --prefer-dist --no-progress
+
+      - name: Get CRA Kit
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/cra-kit.zip" https://github.com/fernandotellado/cra-kit/releases/download/1.0.0/cra-kit.zip
+          unzip -q "$RUNNER_TEMP/cra-kit.zip" -d "$RUNNER_TEMP"
+
+      - name: Check components
+        run: php "$RUNNER_TEMP/cra-kit/cra-kit.php" sbom . --out=sbom --online --exclude=tests,build --fail-on=high
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: component-report
+          path: sbom/

@@ -1,0 +1,164 @@
+{
+    "spdxVersion": "SPDX-2.3",
+    "dataLicense": "CC0-1.0",
+    "SPDXID": "SPDXRef-DOCUMENT",
+    "name": "demo-shop-tools-1.2.0",
+    "documentNamespace": "https://spdx.org/spdxdocs/demo-shop-tools-1.2.0-99e8affc-2ed6-4c8f-815f-5afc992abfc7",
+    "creationInfo": {
+        "created": "2026-12-02T17:58:39Z",
+        "creators": [
+            "Tool: cra-kit-1.0.0",
+            "Organization: Example Studio"
+        ]
+    },
+    "packages": [
+        {
+            "SPDXID": "SPDXRef-Product",
+            "name": "Demo Shop Tools",
+            "versionInfo": "1.2.0",
+            "supplier": "Organization: Example Studio",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "GPL-2.0-or-later",
+            "copyrightText": "NOASSERTION",
+            "primaryPackagePurpose": "APPLICATION"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-1",
+            "name": "guzzlehttp/guzzle",
+            "versionInfo": "7.4.0",
+            "downloadLocation": "git+https://github.com/guzzle/guzzle.git",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "MIT",
+            "copyrightText": "NOASSERTION",
+            "primaryPackagePurpose": "LIBRARY",
+            "comment": "Detected by cra-kit (composer, high confidence) in: vendor/guzzlehttp/guzzle",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:composer/guzzlehttp/guzzle@7.4.0"
+                }
+            ],
+            "homepage": "http://guzzlephp.org/"
+        },
+        {
+            "SPDXID": "SPDXRef-Package-2",
+            "name": "guzzlehttp/psr7",
+            "versionInfo": "2.1.0",
+            "downloadLocation": "git+https://github.com/guzzle/psr7.git",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "MIT",
+            "copyrightText": "NOASSERTION",
+            "primaryPackagePurpose": "LIBRARY",
+            "comment": "Detected by cra-kit (composer, high confidence) in: vendor/guzzlehttp/psr7",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:composer/guzzlehttp/psr7@2.1.0"
+                }
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-Package-3",
+            "name": "psr/http-message",
+            "versionInfo": "1.0.1",
+            "downloadLocation": "git+https://github.com/php-fig/http-message.git",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "MIT",
+            "copyrightText": "NOASSERTION",
+            "primaryPackagePurpose": "LIBRARY",
+            "comment": "Detected by cra-kit (composer, high confidence) in: vendor/psr/http-message",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:composer/psr/http-message@1.0.1"
+                }
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-Package-4",
+            "name": "phpunit/phpunit",
+            "versionInfo": "9.5.10",
+            "downloadLocation": "git+https://github.com/sebastianbergmann/phpunit.git",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "BSD-3-Clause",
+            "copyrightText": "NOASSERTION",
+            "primaryPackagePurpose": "LIBRARY",
+            "comment": "Detected by cra-kit (composer, high confidence) in: vendor/phpunit/phpunit",
+            "externalRefs": [
+                {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceType": "purl",
+                    "referenceLocator": "pkg:composer/phpunit/phpunit@9.5.10"
+                }
+            ]
+        },
+        {
+            "SPDXID": "SPDXRef-Package-5",
+            "name": "Select2",
+            "versionInfo": "4.0.3",
+            "downloadLocation": "NOASSERTION",
+            "filesAnalyzed": false,
+            "licenseConcluded": "NOASSERTION",
+            "licenseDeclared": "NOASSERTION",
+            "copyrightText": "NOASSERTION",
+            "primaryPackagePurpose": "LIBRARY",
+            "comment": "Detected by cra-kit (banner, medium confidence) in: assets/js/select2/select2.min.js"
+        }
+    ],
+    "relationships": [
+        {
+            "spdxElementId": "SPDXRef-DOCUMENT",
+            "relationshipType": "DESCRIBES",
+            "relatedSpdxElement": "SPDXRef-Product"
+        },
+        {
+            "spdxElementId": "SPDXRef-Product",
+            "relationshipType": "CONTAINS",
+            "relatedSpdxElement": "SPDXRef-Package-1"
+        },
+        {
+            "spdxElementId": "SPDXRef-Product",
+            "relationshipType": "CONTAINS",
+            "relatedSpdxElement": "SPDXRef-Package-2"
+        },
+        {
+            "spdxElementId": "SPDXRef-Product",
+            "relationshipType": "CONTAINS",
+            "relatedSpdxElement": "SPDXRef-Package-3"
+        },
+        {
+            "spdxElementId": "SPDXRef-Product",
+            "relationshipType": "CONTAINS",
+            "relatedSpdxElement": "SPDXRef-Package-4"
+        },
+        {
+            "spdxElementId": "SPDXRef-Product",
+            "relationshipType": "CONTAINS",
+            "relatedSpdxElement": "SPDXRef-Package-5"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-1",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Package-2"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-1",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Package-3"
+        },
+        {
+            "spdxElementId": "SPDXRef-Package-2",
+            "relationshipType": "DEPENDS_ON",
+            "relatedSpdxElement": "SPDXRef-Package-3"
+        }
+    ]
+}

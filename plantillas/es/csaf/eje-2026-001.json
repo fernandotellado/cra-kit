@@ -1,0 +1,186 @@
+{
+  "document": {
+    "category": "csaf_security_advisory",
+    "csaf_version": "2.0",
+    "distribution": {
+      "text": "Aviso público. Se puede redistribuir sin restricciones.",
+      "tlp": {
+        "label": "WHITE"
+      }
+    },
+    "lang": "es",
+    "notes": [
+      {
+        "category": "summary",
+        "text": "Las versiones 2.0.0 a 2.4.0 de Formularios Ejemplo permiten que un usuario con rol de colaborador guarde JavaScript en la etiqueta de un campo. El código se ejecuta cuando un administrador abre ese formulario en el editor. Tenemos pruebas de que se está aprovechando. La versión 2.4.1 lo corrige.",
+        "title": "Resumen"
+      },
+      {
+        "category": "general",
+        "text": "Actualiza a la 2.4.1. Si no puedes hacerlo ya, desactiva el plugin o quita el rol de colaborador a las cuentas de las que no te fíes hasta que puedas. Después de actualizar, revisa en Usuarios si hay administradores que no has creado tú y repasa los formularios modificados desde el 28 de noviembre de 2026.",
+        "title": "Qué hacer"
+      },
+      {
+        "category": "legal_disclaimer",
+        "text": "Este aviso describe lo que se sabe en la fecha de publicación y puede actualizarse.",
+        "title": "Condiciones"
+      }
+    ],
+    "publisher": {
+      "category": "vendor",
+      "contact_details": "security@example.com",
+      "name": "Estudio Ejemplo",
+      "namespace": "https://example.com"
+    },
+    "references": [
+      {
+        "category": "self",
+        "summary": "Este aviso en formato CSAF",
+        "url": "https://example.com/seguridad/csaf/2026/eje-2026-001.json"
+      },
+      {
+        "category": "external",
+        "summary": "Página del aviso para usuarios",
+        "url": "https://example.com/seguridad/eje-2026-001/"
+      }
+    ],
+    "title": "Formularios Ejemplo: XSS almacenado en el editor de formularios que se está aprovechando",
+    "tracking": {
+      "current_release_date": "2026-12-06T10:00:00.000Z",
+      "generator": {
+        "date": "2026-12-06T10:00:00.000Z",
+        "engine": {
+          "name": "CRA Kit template",
+          "version": "1.0.0"
+        }
+      },
+      "id": "EJE-2026-001",
+      "initial_release_date": "2026-12-05T16:00:00.000Z",
+      "revision_history": [
+        {
+          "date": "2026-12-05T16:00:00.000Z",
+          "number": "1",
+          "summary": "Primera publicación: explotación confirmada y medida paliativa disponible, todavía sin corrección."
+        },
+        {
+          "date": "2026-12-06T10:00:00.000Z",
+          "number": "2",
+          "summary": "Publicada la versión 2.4.1 con la corrección."
+        }
+      ],
+      "status": "final",
+      "version": "2"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "branches": [
+          {
+            "branches": [
+              {
+                "category": "product_version_range",
+                "name": "vers:generic/>=2.0.0|<2.4.1",
+                "product": {
+                  "name": "Formularios Ejemplo 2.0.0 a 2.4.0",
+                  "product_id": "CSAFPID-0001",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:a:estudio_ejemplo:formularios_ejemplo:*:*:*:*:*:wordpress:*:*"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "2.4.1",
+                "product": {
+                  "name": "Formularios Ejemplo 2.4.1",
+                  "product_id": "CSAFPID-0002",
+                  "product_identification_helper": {
+                    "cpe": "cpe:2.3:a:estudio_ejemplo:formularios_ejemplo:2.4.1:*:*:*:*:wordpress:*:*"
+                  }
+                }
+              }
+            ],
+            "category": "product_name",
+            "name": "Formularios Ejemplo"
+          }
+        ],
+        "category": "vendor",
+        "name": "Estudio Ejemplo"
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cwe": {
+        "id": "CWE-79",
+        "name": "Improper Neutralization of Input During Web Page Generation"
+      },
+      "discovery_date": "2026-12-04T09:15:00.000Z",
+      "ids": [
+        {
+          "system_name": "Avisos de Estudio Ejemplo",
+          "text": "EJE-2026-001"
+        }
+      ],
+      "notes": [
+        {
+          "category": "description",
+          "text": "El editor guarda las etiquetas de los campos sin sanearlas y las muestra sin escapar. Cualquier usuario que pueda editar formularios, colaboradores incluidos, puede guardar JavaScript que se ejecuta en el navegador del administrador que abre ese formulario.",
+          "title": "Descripción"
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "CSAFPID-0002"
+        ],
+        "known_affected": [
+          "CSAFPID-0001"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "date": "2026-12-06T10:00:00.000Z",
+          "details": "Actualiza a la versión 2.4.1 de Formularios Ejemplo desde la pantalla de plugins o descárgala desde la página del producto.",
+          "product_ids": [
+            "CSAFPID-0001"
+          ],
+          "url": "https://example.com/plugins/formularios-ejemplo/"
+        },
+        {
+          "category": "workaround",
+          "details": "Hasta que puedas actualizar, desactiva el plugin o quita el rol de colaborador a las cuentas de las que no te fíes.",
+          "product_ids": [
+            "CSAFPID-0001"
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "cvss_v3": {
+            "baseScore": 5.4,
+            "baseSeverity": "MEDIUM",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+            "version": "3.1"
+          },
+          "products": [
+            "CSAFPID-0001"
+          ]
+        }
+      ],
+      "threats": [
+        {
+          "category": "exploit_status",
+          "date": "2026-12-04T09:15:00.000Z",
+          "details": "Se está aprovechando. Dos clientes nos han enviado registros en los que el código malicioso crea cuentas de administrador nuevas."
+        },
+        {
+          "category": "impact",
+          "details": "Un atacante con una cuenta de colaborador puede hacerse con el control de la web cuando un administrador abre el formulario afectado."
+        }
+      ],
+      "title": "XSS almacenado en las etiquetas de los campos de formulario"
+    }
+  ]
+}

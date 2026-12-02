@@ -1,0 +1,5 @@
+{
+    "name": "example/demo-shop-tools",
+    "require": { "guzzlehttp/guzzle": "^7.4" },
+    "require-dev": { "phpunit/phpunit": "^9.5" }
+}

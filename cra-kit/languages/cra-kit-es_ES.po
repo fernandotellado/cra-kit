@@ -1,0 +1,330 @@
+# Copyright (C) 2026 Fernando Tellado
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: es_ES\n"
+"Language-Team: Español de España\n"
+"Last-Translator: Fernando Tellado\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-02 18:00+0000\n"
+"POT-Creation-Date: 2026-12-02T17:54:54+00:00\n"
+"Project-Id-Version: CRA Kit 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/fernandotellado/cra-kit/issues\n"
+"X-Domain: cra-kit\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: cra-kit.php:3
+#: includes/class-ayudawp-crakit-admin.php:73
+#: includes/class-ayudawp-crakit-admin.php:74
+msgid "CRA Kit"
+msgstr "CRA Kit"
+
+#. Plugin URI of the plugin
+#: cra-kit.php:4
+msgid "https://github.com/fernandotellado/cra-kit"
+msgstr "https://github.com/fernandotellado/cra-kit"
+
+#. Description of the plugin
+#: cra-kit.php:5
+msgid "Component list (SBOM), due diligence report and Cyber Resilience Act deadlines for the plugins and themes you sell."
+msgstr "Relación de componentes (SBOM), informe de diligencia debida y plazos del Reglamento de Ciberresiliencia para los plugins y temas que vendes."
+
+#. Author of the plugin
+#: cra-kit.php:9
+msgid "Fernando Tellado"
+msgstr "Fernando Tellado"
+
+#. Author URI of the plugin
+#: cra-kit.php:10
+msgid "https://ayudawp.com"
+msgstr "https://ayudawp.com"
+
+#: includes/class-ayudawp-crakit-admin.php:103
+msgid "Open"
+msgstr "Abrir"
+
+#: includes/class-ayudawp-crakit-admin.php:137
+msgid "Choose a plugin or a theme, or upload a zip file."
+msgstr "Elige un plugin o un tema, o sube un archivo zip."
+
+#: includes/class-ayudawp-crakit-admin.php:138
+msgid "That plugin or theme is not installed on this site."
+msgstr "Ese plugin o tema no está instalado en este sitio."
+
+#: includes/class-ayudawp-crakit-admin.php:139
+msgid "Choose at least one output."
+msgstr "Elige al menos un resultado."
+
+#: includes/class-ayudawp-crakit-admin.php:140
+msgid "The zip file could not be uploaded."
+msgstr "No se ha podido subir el archivo zip."
+
+#: includes/class-ayudawp-crakit-admin.php:141
+msgid "The uploaded file is not a zip file."
+msgstr "El archivo subido no es un zip."
+
+#: includes/class-ayudawp-crakit-admin.php:142
+msgid "This server cannot open zip files (the PHP zip extension is missing). Pick an installed plugin or theme instead."
+msgstr "Este servidor no puede abrir archivos zip (falta la extensión zip de PHP). Elige un plugin o un tema instalado."
+
+#: includes/class-ayudawp-crakit-admin.php:143
+msgid "The zip file could not be opened."
+msgstr "No se ha podido abrir el archivo zip."
+
+#: includes/class-ayudawp-crakit-admin.php:144
+msgid "The zip file contains paths outside its own folder and was not extracted."
+msgstr "El archivo zip contiene rutas fuera de su propia carpeta y no se ha descomprimido."
+
+#: includes/class-ayudawp-crakit-admin.php:145
+msgid "The zip file is too big once extracted."
+msgstr "El archivo zip es demasiado grande una vez descomprimido."
+
+#: includes/class-ayudawp-crakit-admin.php:146
+msgid "The zip file could not be extracted to the temporary folder."
+msgstr "No se ha podido descomprimir el archivo zip en la carpeta temporal."
+
+#: includes/class-ayudawp-crakit-admin.php:147
+msgid "The plugin file could not be copied to the temporary folder."
+msgstr "No se ha podido copiar el archivo del plugin a la carpeta temporal."
+
+#: includes/class-ayudawp-crakit-admin.php:148
+msgid "That result is no longer available. Generate it again."
+msgstr "Ese resultado ya no está disponible. Vuelve a generarlo."
+
+#: includes/class-ayudawp-crakit-admin.php:203
+#: includes/class-ayudawp-crakit-admin.php:375
+#: includes/class-ayudawp-crakit-admin.php:405
+#: includes/class-ayudawp-crakit-admin.php:418
+msgid "You do not have permission to use this tool."
+msgstr "No tienes permiso para usar esta herramienta."
+
+#: includes/class-ayudawp-crakit-admin.php:432
+msgid "Builds the component list (SBOM) of a plugin or theme you distribute, with a due diligence report, and works out the reporting deadlines of the EU Cyber Resilience Act. Use it on your development site: it reads the files of the plugin or theme you pick, it does not audit the site."
+msgstr "Genera la relación de componentes (SBOM) de un plugin o tema que distribuyes, con un informe de diligencia debida, y calcula los plazos de notificación del Reglamento de Ciberresiliencia de la UE. Úsalo en tu sitio de desarrollo: lee los archivos del plugin o tema que elijas, no audita el sitio."
+
+#. translators: %s: link to the templates on GitHub
+#: includes/class-ayudawp-crakit-admin.php:438
+#, php-format
+msgid "Templates for user notices, the disclosure policy and the ENISA reporting form: %s. Not legal advice."
+msgstr "Plantillas de avisos a usuarios, política de divulgación y formulario de notificación de ENISA: %s. No es asesoramiento jurídico."
+
+#: includes/class-ayudawp-crakit-admin.php:439
+msgid "CRA Kit on GitHub"
+msgstr "CRA Kit en GitHub"
+
+#: includes/class-ayudawp-crakit-admin.php:466
+msgid "Download CycloneDX"
+msgstr "Descargar CycloneDX"
+
+#: includes/class-ayudawp-crakit-admin.php:467
+msgid "Download SPDX"
+msgstr "Descargar SPDX"
+
+#: includes/class-ayudawp-crakit-admin.php:468
+msgid "Download report"
+msgstr "Descargar informe"
+
+#. translators: 1: plugin or theme name, 2: version
+#: includes/class-ayudawp-crakit-admin.php:476
+#, php-format
+msgid "Result for %1$s %2$s"
+msgstr "Resultado de %1$s %2$s"
+
+#. translators: 1: number of components, 2: high findings, 3: medium findings, 4: informative findings
+#: includes/class-ayudawp-crakit-admin.php:486
+#, php-format
+msgid "%1$d components identified. Findings: %2$d high, %3$d medium, %4$d informative."
+msgstr "%1$d componentes identificados. Avisos: %2$d altos, %3$d medios y %4$d informativos."
+
+#: includes/class-ayudawp-crakit-admin.php:493
+msgid "The result is kept for one hour."
+msgstr "El resultado se guarda durante una hora."
+
+#: includes/class-ayudawp-crakit-admin.php:519
+msgid "Discard result"
+msgstr "Descartar resultado"
+
+#: includes/class-ayudawp-crakit-admin.php:541
+msgid "Component list (SBOM)"
+msgstr "Relación de componentes (SBOM)"
+
+#: includes/class-ayudawp-crakit-admin.php:547
+msgid "What to analyse"
+msgstr "Qué analizar"
+
+#: includes/class-ayudawp-crakit-admin.php:553
+msgid "An installed plugin or theme"
+msgstr "Un plugin o tema instalado"
+
+#: includes/class-ayudawp-crakit-admin.php:557
+msgid "Plugin or theme"
+msgstr "Plugin o tema"
+
+#: includes/class-ayudawp-crakit-admin.php:559
+msgid "Choose one"
+msgstr "Elige uno"
+
+#: includes/class-ayudawp-crakit-admin.php:560
+msgid "Plugins"
+msgstr "Plugins"
+
+#: includes/class-ayudawp-crakit-admin.php:565
+msgid "Themes"
+msgstr "Temas"
+
+#: includes/class-ayudawp-crakit-admin.php:576
+msgid "The zip file you distribute"
+msgstr "El archivo zip que distribuyes"
+
+#: includes/class-ayudawp-crakit-admin.php:580
+msgid "Zip file"
+msgstr "Archivo zip"
+
+#: includes/class-ayudawp-crakit-admin.php:585
+msgid "Analyse what your customers install. If your build leaves out development files, upload the release zip instead of picking the copy installed here."
+msgstr "Analiza lo que instalan tus clientes. Si tu proceso de compilación deja fuera los archivos de desarrollo, sube el zip de la versión en lugar de elegir la copia instalada aquí."
+
+#: includes/class-ayudawp-crakit-admin.php:591
+msgid "Outputs"
+msgstr "Resultados"
+
+#: includes/class-ayudawp-crakit-admin.php:596
+msgid "Due diligence report (Markdown)"
+msgstr "Informe de diligencia debida (Markdown)"
+
+#: includes/class-ayudawp-crakit-admin.php:601
+msgid "Report language"
+msgstr "Idioma del informe"
+
+#: includes/class-ayudawp-crakit-admin.php:610
+msgid "Online check"
+msgstr "Comprobación en línea"
+
+#: includes/class-ayudawp-crakit-admin.php:614
+msgid "Look up known vulnerabilities, latest versions and abandoned packages"
+msgstr "Buscar vulnerabilidades conocidas, últimas versiones y paquetes abandonados"
+
+#: includes/class-ayudawp-crakit-admin.php:617
+msgid "Sends only package names and versions to OSV.dev, Packagist and the npm registry. Nothing about this site is sent."
+msgstr "Solo envía nombres de paquete y versiones a OSV.dev, Packagist y el registro de npm. No se envía nada de este sitio."
+
+#: includes/class-ayudawp-crakit-admin.php:622
+msgid "Folders to skip"
+msgstr "Carpetas que no se analizan"
+
+#: includes/class-ayudawp-crakit-admin.php:625
+msgid "Relative to the plugin or theme folder, separated by commas."
+msgstr "Relativas a la carpeta del plugin o del tema, separadas por comas."
+
+#: includes/class-ayudawp-crakit-admin.php:629
+msgid "Generate"
+msgstr "Generar"
+
+#: includes/class-ayudawp-crakit-admin.php:664
+msgid "Reporting deadlines"
+msgstr "Plazos de notificación"
+
+#: includes/class-ayudawp-crakit-admin.php:665
+msgid "Article 14 deadlines from the moment you became aware of an actively exploited vulnerability or a severe incident. The ENISA platform asks for dates in UTC."
+msgstr "Plazos del artículo 14 desde que tienes conocimiento de una vulnerabilidad aprovechada activamente o de un incidente grave. La plataforma de ENISA pide las fechas en UTC."
+
+#: includes/class-ayudawp-crakit-admin.php:681
+msgid "Type"
+msgstr "Tipo"
+
+#: includes/class-ayudawp-crakit-admin.php:684
+msgid "Actively exploited vulnerability"
+msgstr "Vulnerabilidad aprovechada activamente"
+
+#: includes/class-ayudawp-crakit-admin.php:685
+msgid "Severe incident"
+msgstr "Incidente grave"
+
+#: includes/class-ayudawp-crakit-admin.php:690
+msgid "When you became aware"
+msgstr "Cuándo tuviste conocimiento"
+
+#: includes/class-ayudawp-crakit-admin.php:694
+msgid "Fix or mitigation available"
+msgstr "Corrección o mitigación disponible"
+
+#: includes/class-ayudawp-crakit-admin.php:697
+msgid "Vulnerabilities only. Optional."
+msgstr "Solo para vulnerabilidades. Opcional."
+
+#: includes/class-ayudawp-crakit-admin.php:701
+msgid "72 h notification sent"
+msgstr "Notificación de 72 h enviada"
+
+#: includes/class-ayudawp-crakit-admin.php:704
+msgid "Severe incidents only. Optional."
+msgstr "Solo para incidentes graves. Opcional."
+
+#: includes/class-ayudawp-crakit-admin.php:708
+msgid "Time zone of these dates"
+msgstr "Zona horaria de estas fechas"
+
+#: includes/class-ayudawp-crakit-admin.php:718
+msgid "Work out deadlines"
+msgstr "Calcular plazos"
+
+#: includes/class-ayudawp-crakit-admin.php:747
+#: includes/class-ayudawp-crakit-admin.php:752
+msgid "Unknown time zone."
+msgstr "Zona horaria desconocida."
+
+#: includes/class-ayudawp-crakit-admin.php:763
+msgid "One of the dates is not valid."
+msgstr "Una de las fechas no es válida."
+
+#: includes/class-ayudawp-crakit-admin.php:768
+msgid "Enter when you became aware."
+msgstr "Indica cuándo tuviste conocimiento."
+
+#: includes/class-ayudawp-crakit-admin.php:784
+msgid "Awareness"
+msgstr "Conocimiento"
+
+#: includes/class-ayudawp-crakit-admin.php:785
+msgid "Early warning (24 h)"
+msgstr "Alerta temprana (24 h)"
+
+#: includes/class-ayudawp-crakit-admin.php:786
+msgid "Notification (72 h)"
+msgstr "Notificación (72 h)"
+
+#: includes/class-ayudawp-crakit-admin.php:787
+msgid "Final report (14 days after the fix)"
+msgstr "Informe final (14 días tras la corrección)"
+
+#: includes/class-ayudawp-crakit-admin.php:788
+msgid "Final report (one month after the 72 h notification)"
+msgstr "Informe final (un mes tras la notificación de 72 h)"
+
+#: includes/class-ayudawp-crakit-admin.php:791
+msgid "Add when the fix or mitigation became available to work out the final report."
+msgstr "Indica cuándo estuvo disponible la corrección o la mitigación para calcular el informe final."
+
+#: includes/class-ayudawp-crakit-admin.php:792
+msgid "The final report is worked out as if the notification went out when the 72 hours ran out. Add the real date for the exact figure."
+msgstr "El informe final se calcula como si la notificación se enviara al agotar las 72 horas. Indica la fecha real para el plazo exacto."
+
+#: includes/class-ayudawp-crakit-admin.php:801
+msgid "Milestone"
+msgstr "Hito"
+
+#: includes/class-ayudawp-crakit-admin.php:820
+msgid "Deadlines run from when you became aware, not from when it happened."
+msgstr "Los plazos se cuentan desde que tienes conocimiento, no desde que ocurrió."
+
+#: includes/class-ayudawp-crakit-admin.php:821
+msgid "Also inform affected users (Article 14(8)) without waiting for the final report."
+msgstr "Informa también a los usuarios afectados (artículo 14, apartado 8) sin esperar al informe final."
+
+#: includes/class-ayudawp-crakit-admin.php:822
+msgid "Micro and small enterprises cannot be fined for missing the 24 h deadline (Article 64(10)), but they can for the rest."
+msgstr "Las microempresas y pequeñas empresas no pueden ser multadas por incumplir el plazo de 24 h (artículo 64, apartado 10), pero sí por el resto."
