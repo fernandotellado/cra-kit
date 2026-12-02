@@ -1,0 +1,61 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  php:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        php: ['7.4', '8.0', '8.1', '8.2', '8.3', '8.4']
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+
+      - name: Lint
+        run: |
+          for f in cra-kit/*.php cra-kit/includes/*.php snippets/*.php; do php -l "$f"; done
+
+      - name: Command line on the demo plugin
+        run: |
+          php cra-kit/cra-kit.php sbom examples/demo-shop-tools --out=/tmp/sbom --format=cyclonedx,spdx,md
+          php cra-kit/cra-kit.php sbom examples/demo-shop-tools --out=/tmp/sbom --format=md --lang=en --quiet
+          php -r '$d = json_decode(file_get_contents("/tmp/sbom/demo-shop-tools-1.2.0.cdx.json"), true); exit(count($d["components"]) === 5 ? 0 : 1);'
+          php -r '$d = json_decode(file_get_contents("/tmp/sbom/demo-shop-tools-1.2.0.spdx.json"), true); exit($d["spdxVersion"] === "SPDX-2.3" ? 0 : 1);'
+
+      - name: Deadlines
+        run: php cra-kit/cra-kit.php deadlines "2027-01-31 10:00" --tz=Europe/Madrid --type=incident
+
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Validate SBOM output against the official schemas
+        run: |
+          pip install "cyclonedx-python-lib[json-validation]" spdx-tools
+          php cra-kit/cra-kit.php sbom examples/demo-shop-tools --out=/tmp/sbom --format=cyclonedx,spdx --quiet
+          python tests/validate_sbom.py /tmp/sbom
+
+      - name: Validate CSAF examples (schema, mandatory and optional tests)
+        run: |
+          cd tests && npm install --no-save @secvisogram/csaf-validator-lib
+          node validate_csaf.mjs ../plantillas/es/csaf/*.json ../templates/en/csaf/*.json
