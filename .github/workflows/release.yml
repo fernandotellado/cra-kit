@@ -1,0 +1,24 @@
+# Builds the installable plugin zip and attaches it to every published release.
+
+name: Plugin zip
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build cra-kit.zip
+        run: zip -r cra-kit.zip cra-kit
+
+      - name: Attach to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "${{ github.event.release.tag_name }}" cra-kit.zip --clobber
